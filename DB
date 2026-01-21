@@ -1,0 +1,5 @@
+students
+- id (INT, PRIMARY KEY)
+- name (VARCHAR)
+- email (VARCHAR)
+- password (VARCHAR)
